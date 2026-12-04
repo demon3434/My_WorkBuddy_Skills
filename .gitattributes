@@ -1,0 +1,6 @@
+# 统一行尾, 防止 .sh/.py 被转成 CRLF 导致 Linux 上跑不了
+* text=auto
+*.sh text eol=lf
+*.py text eol=lf
+*.md text
+*.md linguist-documentation
